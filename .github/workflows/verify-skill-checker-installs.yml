@@ -11,6 +11,8 @@ jobs:
   install:
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
     strategy:
       fail-fast: false
       matrix:

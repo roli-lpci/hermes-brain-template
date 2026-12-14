@@ -25,4 +25,4 @@ jobs:
         with:
           python-version: "3.11"
       - name: Test the installed checker and retry guidance
-        run: python -I .github/verification/skill_checker_installs.py
+        run: python -I -X utf8 .github/verification/skill_checker_installs.py
